@@ -59,4 +59,3 @@ autorização do próprio profissional.
 | `dion` | `48076759` | Produção do HTML, host do código pelo Live Share, conexão efetiva com CSS e deploy |
 | `amauri` | `48317357` | Produção do JavaScript |
 | `daniel` | `47346388` | Produção do CSS e conexão efetiva com HTML |
-| `alison` | `removido` | `removido` |
